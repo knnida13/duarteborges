@@ -28,8 +28,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+My research is focused on theorical linguistics, specially formal syntax (Generative Grammar) and its interfaces such as semantics (Formal Semantics) and morphology (Distribuited Morphology). My work is based in brasilian indigenous languages speaccially Mebêngôkre (Kayapo, Macro Je) and Paumari (Arawa). Apart from formal linguistics approach, I'm interested in linguistics typology, ethnoastronomy and frontiers in science such as human language evolution and astrobiology.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
+Previously, I made my PhD in Federal University of Rio de Janeiro under the advisor by Isabella Pederneira and coadvisor Fábio Bonfim Duarte. 
 Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
