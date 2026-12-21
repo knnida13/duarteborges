@@ -28,7 +28,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-My research is focused on theorical linguistics, specially formal syntax (Generative Grammar) and its interfaces such as semantics (Formal Semantics) and morphology (Distribuited Morphology). My work is based in brasilian indigenous languages speaccially Mebêngôkre (Kayapo, Macro Je) and Paumari (Arawa). Apart from formal linguistics approach, I'm interested in linguistics typology, ethnoastronomy and frontiers in science such as human language evolution and astrobiology.
+My research is focused on theorical linguistics, specially formal syntax (Generative Grammar) and its interfaces such as semantics (Formal Semantics) and morphology (Distribuited Morphology). My work is based in brasilian indigenous languages speaccially Mebêngôkre (Kayapo, Macro Je) and Paumari (Arawa). Apart from formal linguistics approach, I'm interested in linguistics typology, ethnoastronomy and frontiers in science such as human language evolution.
 
 Previously, I made my PhD in Federal University of Rio de Janeiro under the advisor by Isabella Pederneira and coadvisor Fábio Bonfim Duarte. 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+
