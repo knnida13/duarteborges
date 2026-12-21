@@ -2,8 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a> I'm an Assistant Professor of Linguistics in Institute of Xingu Studies (IEX) at Federal University of 
-South and Southeast of Pará (UNIFESSPA).
+subtitle: <a href='#'>Affiliations</a> I'm an Assistant Professor of Linguistics in Institute of Xingu Studies (IEX) at Federal University of South and Southeast of Pará (UNIFESSPA).
 
 profile:
   align: right
