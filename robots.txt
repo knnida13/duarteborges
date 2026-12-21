@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://knnida13.github.io/duarteborges/pagina/sitemap.xml
+Sitemap: https://knnida13.github.io/duarteborges/sitemap.xml
